@@ -1,0 +1,3 @@
+Welcome to the notas_flutter wiki!
+
+<pre><code>flutter packages get</code></pre>
